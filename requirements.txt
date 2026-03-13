@@ -1,0 +1,14 @@
+anthropic==0.76.0
+streamlit==1.50.0
+chromadb==0.4.22
+sentence-transformers>=2.3.1
+langchain-text-splitters==1.1.0
+pypdf>=4.0.0,<5.0.0
+python-docx>=1.1.0,<2.0.0
+html2text>=2024.2.26
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+lxml>=5.1.0
+python-dotenv>=1.0.0
+pydantic>=2.5.3
+pydantic-settings>=2.12.0

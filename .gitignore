@@ -1,0 +1,13 @@
+.env
+data/chroma_db/
+uploads/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
+.venv/
+venv/
